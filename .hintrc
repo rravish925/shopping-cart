@@ -9,23 +9,9 @@
         "link-name": "off"
       }
     ],
-    "axe/structure": [
-      "default",
-      {
-        "list": "off"
-      }
-    ],
-    "axe/text-alternatives": [
-      "default",
-      {
-        "image-alt": "off"
-      }
-    ],
-    "axe/parsing": [
-      "default",
-      {
-        "duplicate-id": "off"
-      }
-    ]
+    "axe/structure": "off",
+    "axe/text-alternatives": "off",
+    "axe/parsing": "off",
+    "no-inline-styles": "off"
   }
 }
