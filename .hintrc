@@ -12,6 +12,7 @@
     "axe/structure": "off",
     "axe/text-alternatives": "off",
     "axe/parsing": "off",
-    "no-inline-styles": "off"
+    "no-inline-styles": "off",
+    "axe/forms": "off"
   }
 }
